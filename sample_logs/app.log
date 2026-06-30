@@ -1,0 +1,14 @@
+2026-06-12 09:00:01 INFO Server started on port 8080
+2026-06-12 09:01:14 INFO request handled in 42ms
+2026-06-12 09:02:03 WARN slow query detected: 1.2s for orders lookup
+2026-06-12 09:15:22 ERROR Connection refused to 10.0.0.5:5432
+2026-06-12 09:15:51 ERROR Connection refused to 10.0.0.5:5432
+2026-06-12 09:16:30 ERROR Connection refused to 10.0.0.5:5432
+2026-06-12 09:17:02 WARN retrying connection to 10.0.0.5:5432 (attempt 4)
+2026-06-12 09:18:45 INFO connection to 10.0.0.5:5432 restored
+2026-06-12 10:05:12 INFO request handled in 38ms
+2026-06-12 10:22:01 ERROR Order 3fa85f64-5717-4562-b3fc-2c963f66afa6 failed: insufficient stock
+2026-06-12 10:31:45 ERROR Order 9c858901-8a57-4791-81fe-4c455b099bc9 failed: insufficient stock
+2026-06-12 10:40:12 WARN disk usage above threshold: 87%
+2026-06-12 11:02:33 ERROR Order 1bd4a2e0-1234-4567-89ab-cdef01234567 failed: insufficient stock
+2026-06-12 11:15:00 INFO scheduled cleanup completed
